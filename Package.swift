@@ -12,7 +12,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FullAuthRFIDNightly",
-            url: "https://pods.regulaforensics.com/Nightly/FullAuthRFIDNightly/9.11.21998/DocumentReaderCoreNightly_fullauthrfid_9.11.21998.zip",
-            checksum: "82797274ddefc456834b871be8af5109db835fe11d278b362ecc921a22cf9db1"),
+            url: "https://pods.regulaforensics.com/Nightly/FullAuthRFIDNightly/9.11.21999/DocumentReaderCoreNightly_fullauthrfid_9.11.21999.zip",
+            checksum: "1962143c26c1cf6e571b7171f5bc0fc7a5b0eaaea51017286e81a80844f6571e"),
     ]
 )
